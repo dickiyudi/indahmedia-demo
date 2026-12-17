@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kopi Senja Kudus — Warung Kopi &amp; Camilan (Contoh Demo)</title>
+<meta name="description" content="Contoh landing page warung kopi: menu, harga, jam buka, dan tombol pesan via WhatsApp. Halaman demo buatan Indah Media.">
+<meta property="og:title" content="Kopi Senja Kudus — Contoh Landing Page UMKM">
+<meta property="og:description" content="Menu kopi & camilan, pesan langsung via WhatsApp. Contoh demo oleh Indah Media.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3b2416">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b2416'/%3E%3Ctext x='32' y='44' font-size='30' text-anchor='middle'%3E%E2%98%95%3C/text%3E%3C/svg%3E">
+<style>
+:root{--cream:#faf3e7;--paper:#fffaf1;--brown:#3b2416;--coffee:#6f4a2f;--caramel:#c98a4b;--muted:#7a675a;--wa:#25d366}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--brown);line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,243,231,.94);backdrop-filter:blur(8px);border-bottom:1px solid #ead9c2}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-family:Georgia,serif;font-size:1.3rem;font-weight:700}
+.logo span{color:var(--caramel)}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#06281a;box-shadow:0 8px 22px rgba(37,211,102,.3)}
+.btn-brown{background:var(--brown);color:var(--cream)}
+.hero{padding:76px 0 60px;text-align:center;background:radial-gradient(680px 320px at 50% -40px,rgba(201,138,75,.35),transparent 65%),var(--cream)}
+.hero .cup{font-size:3.2rem}
+h1{font-family:Georgia,serif;font-size:clamp(2rem,5.4vw,3.2rem);line-height:1.2;margin:14px auto 16px;max-width:720px}
+h1 em{color:var(--coffee)}
+.hero p{max-width:580px;margin:0 auto 30px;color:var(--muted);font-size:1.07rem}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.badge{background:var(--paper);border:1px solid #ead9c2;border-radius:999px;padding:7px 16px;font-size:.88rem;color:var(--coffee);font-weight:600}
+section{padding:60px 0}
+.sec-head{text-align:center;margin-bottom:38px}
+.sec-head h2{font-family:Georgia,serif;font-size:clamp(1.6rem,3.6vw,2.2rem);margin-bottom:10px}
+.sec-head p{color:var(--muted)}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.item{background:var(--paper);border:1px solid #ead9c2;border-radius:18px;padding:24px}
+.item .emoji{font-size:2rem}
+.item h3{margin:10px 0 6px;font-size:1.12rem}
+.item p{color:var(--muted);font-size:.94rem}
+.item .row{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.price{font-family:Georgia,serif;font-size:1.25rem;font-weight:700;color:var(--coffee)}
+.order{font-size:.88rem;font-weight:700;color:#128c4a}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.info .card{background:var(--paper);border:1px solid #ead9c2;border-radius:18px;padding:26px;text-align:center}
+.info .card .emoji{font-size:1.9rem}
+.info h3{margin:10px 0 6px}
+.info p{color:var(--muted);font-size:.95rem}
+.cta{text-align:center;background:linear-gradient(135deg,var(--brown),var(--coffee));color:var(--cream);border-radius:24px;padding:52px 24px;margin:0 20px}
+.cta h2{font-family:Georgia,serif;font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:12px}
+.cta p{opacity:.85;max-width:520px;margin:0 auto 28px}
+footer{padding:34px 0 90px;text-align:center;color:var(--muted);font-size:.9rem}
+.demo-note{margin-top:10px;font-size:.78rem;letter-spacing:1px;text-transform:uppercase}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:var(--wa);color:#06281a;font-weight:800;padding:14px 20px;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.28)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">☕ Kopi <span>Senja</span></a>
+    <a class="btn btn-wa" href="https://wa.me/6289625402224?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan." target="_blank" rel="noopener">Pesan via WA</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="cup">☕</div>
+    <h1>Ngopi Santai, <em>Rasa Tetap Serius</em></h1>
+    <p>Kopi tubruk, es kopi susu, dan camilan rumahan dengan harga bersahabat. Pesan dari rumah, ambil tanpa antre — atau nongkrong santai sampai malam.</p>
+    <a class="btn btn-wa" href="https://wa.me/6289625402224?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan." target="_blank" rel="noopener">Pesan Sekarang via WhatsApp</a>
+    <div class="badges">
+      <span class="badge">🕐 Buka 09.00–23.00</span>
+      <span class="badge">📍 Kudus, Jawa Tengah</span>
+      <span class="badge">💵 Mulai Rp8.000</span>
+    </div>
+  </div>
+</div>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Menu Favorit</h2>
+      <p>Harga contoh — klik "Pesan" untuk order langsung via WhatsApp.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="item"><div class="emoji">☕</div><h3>Kopi Tubruk</h3><p>Kopi robusta diseduh pekat, gula bisa diatur sesuai selera.</p><div class="row"><span class="price">Rp8.000</span><a class="order" href="https://wa.me/6289625402224?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Kopi%20Tubruk." target="_blank" rel="noopener">Pesan →</a></div></div>
+      <div class="item"><div class="emoji">🧋</div><h3>Es Kopi Susu Senja</h3><p>Espresso, susu segar, dan gula aren. Yang paling laris di sini.</p><div class="row"><span class="price">Rp13.000</span><a class="order" href="https://wa.me/6289625402224?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Es%20Kopi%20Susu%20Senja." target="_blank" rel="noopener">Pesan →</a></div></div>
+      <div class="item"><div class="emoji">🍵</div><h3>Matcha Latte</h3><p>Matcha creamy untuk yang tidak minum kopi.</p><div class="row"><span class="price">Rp15.000</span><a class="order" href="https://wa.me/6289625402224?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Matcha%20Latte." target="_blank" rel="noopener">Pesan →</a></div></div>
+      <div class="item"><div class="emoji">🍌</div><h3>Pisang Goreng Cokelat</h3><p>Pisang goreng renyah dengan taburan cokelat dan keju.</p><div class="row"><span class="price">Rp10.000</span><a class="order" href="https://wa.me/6289625402224?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Pisang%20Goreng%20Cokelat." target="_blank" rel="noopener">Pesan →</a></div></div>
+      <div class="item"><div class="emoji">🍟</div><h3>Kentang Goreng</h3><p>Kentang goreng gurih, teman wajib ngopi sore.</p><div class="row"><span class="price">Rp12.000</span><a class="order" href="https://wa.me/6289625402224?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Kentang%20Goreng." target="_blank" rel="noopener">Pesan →</a></div></div>
+      <div class="item"><div class="emoji">🍜</div><h3>Indomie Telur Kornet</h3><p>Indomie goreng telur kornet, penyelamat lapar tengah malam.</p><div class="row"><span class="price">Rp15.000</span><a class="order" href="https://wa.me/6289625402224?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan%20Indomie%20Telur%20Kornet." target="_blank" rel="noopener">Pesan →</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="info">
+      <div class="card"><div class="emoji">🕐</div><h3>Jam Buka</h3><p>Setiap hari<br>09.00 – 23.00 WIB</p></div>
+      <div class="card"><div class="emoji">📍</div><h3>Lokasi</h3><p>Jl. Contoh Raya No. 1<br>Kudus, Jawa Tengah</p></div>
+      <div class="card"><div class="emoji">📱</div><h3>Pesan Cepat</h3><p>WhatsApp 0896-2540-2224<br>Ambil sendiri tanpa antre</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap" style="padding-bottom:60px">
+  <div class="cta">
+    <h2>Lagi Pengen Ngopi?</h2>
+    <p>Klik tombol di bawah, sebutkan pesananmu, dan kami siapkan. Sampai jumpa di Kopi Senja!</p>
+    <a class="btn btn-wa" href="https://wa.me/6289625402224?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan." target="_blank" rel="noopener">Pesan via WhatsApp</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div><b>Kopi Senja Kudus</b> — Ngopi santai, rasa tetap serius.</div>
+    <div class="demo-note">Contoh Demo · Halaman contoh buatan Indah Media · Nama usaha, menu, dan harga hanya ilustrasi</div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/6289625402224?text=Halo%20Kopi%20Senja%2C%20saya%20mau%20pesan." target="_blank" rel="noopener">💬 Pesan</a>
+</body>
+</html>
